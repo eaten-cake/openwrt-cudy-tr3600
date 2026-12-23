@@ -1,0 +1,12 @@
+--- a/target/linux/mediatek/dts/mt7987b-cudy-tr3600-v1.dts
++++ b/target/linux/mediatek/dts/mt7987b-cudy-tr3600-v1.dts
+@@ -102,6 +102,8 @@
+ &mdio {
+ 	phy1: phy@1 {
+ 		compatible = "ethernet-phy-id001c.c849";
+ 		reg = <1>;
++		eee-broken-100tx;
++		eee-broken-1000t;
+ 		reset-gpios = <&pio 42 GPIO_ACTIVE_LOW>;
+ 		reset-assert-us = <100000>;
+ 		reset-deassert-us = <120000>;
